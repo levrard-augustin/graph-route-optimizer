@@ -11,7 +11,7 @@ Moteur de calcul et d'optimisation de tournées développé en **C** sur les ré
 
 ## Contexte du projet
 
-Projet d'algorithmique et de théorie des graphes réalisé en binôme en 2ᵉ année à l'**ESIEA (campus de Laval)** par **Augustin Levrard** et **[Prénom] Masson**.
+Projet d'algorithmique et de théorie des graphes réalisé en binôme en 2ᵉ année à l'**ESIEA (campus de Laval)** par **Augustin Levrard** et **Jules Masson**.
 
 L'objectif était de concevoir une chaîne complète performante en **C pur**, sans bibliothèques algorithmiques externes, capable de traiter des graphes routiers de grande taille (données de Laval et du département de la Mayenne) tout en maîtrisant la complexité temporelle et la gestion mémoire.
 
